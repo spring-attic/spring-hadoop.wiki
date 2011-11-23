@@ -1,6 +1,6 @@
 Welcome to the spring-hadoop wiki!
 
-The Spring Hadoop provides extensions to Spring, Spring Batch, and Spring Integration to build manageable and robust pipeline solutions around Hadoop. 
+The Spring Hadoop provides extensions to [Spring](http://www.springsource.org/spring-core), [Spring Batch](http://www.springsource.org/spring-batch), and [Spring Integration](http://www.springsource.org/spring-integration) to build manageable and robust pipeline solutions around Hadoop.  
 
 # Features
 * Data Pipelines
