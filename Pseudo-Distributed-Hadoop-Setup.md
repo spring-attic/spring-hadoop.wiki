@@ -129,6 +129,7 @@ Start by sourcing the environment settings
 	source hadoop-1.0.4-env
 
 Format the hadoop file system
+_You only do this step once for a new cluster!_
 
 	hadoop namenode -format
 
