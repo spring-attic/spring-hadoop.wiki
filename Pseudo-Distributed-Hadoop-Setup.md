@@ -62,13 +62,13 @@ Create a hadoop-1.0.4-env file with the following content
 
 	<configuration>
 	    <property>
-		<name>hadoop.tmp.dir</name>
-		<value>/home/${user.name}/Hadoop/hadoop-1.0.4-store</value>
-		<description>A base for other temporary directories.</description>
+	        <name>hadoop.tmp.dir</name>
+	        <value>/home/${user.name}/Hadoop/hadoop-1.0.4-store</value>
+	        <description>A base for other temporary directories.</description>
 	    </property>
 	    <property>
-		<name>fs.default.name</name>
-		<value>hdfs://localhost:8020</value>
+	        <name>fs.default.name</name>
+	        <value>hdfs://localhost:8020</value>
 	    </property>
 	</configuration>
 
@@ -81,16 +81,16 @@ Create a hadoop-1.0.4-env file with the following content
 
 	<configuration>
 	    <property>
-	      <name>dfs.replication</name>
-	      <value>1</value>
+	        <name>dfs.replication</name>
+	        <value>1</value>
 	    </property>
 	    <property>
-	      <name>dfs.support.broken.append</name>
-	      <value>true</value>
+	        <name>dfs.support.broken.append</name>
+	        <value>true</value>
 	    </property>
 	    <property>
-	      <name>dfs.webhdfs.enabled</name>
-	      <value>true</value>
+	        <name>dfs.webhdfs.enabled</name>
+	        <value>true</value>
 	    </property>
 	</configuration>
 
@@ -103,8 +103,8 @@ Create a hadoop-1.0.4-env file with the following content
 
 	<configuration>
 	    <property>
-	      <name>mapred.job.tracker</name>
-	      <value>localhost:8021</value>
+	        <name>mapred.job.tracker</name>
+	        <value>localhost:8021</value>
 	    </property>
 	</configuration>
 
