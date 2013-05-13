@@ -20,7 +20,7 @@ Try connecting to local host with ssh (should not be prompted for password)
 
 Navigate to http://hadoop.apache.org/releases.html
 
-Click `Download` link, click `Download release now!` link
+Click `Download` link, then click `Download release now!` link
 
 Pick a download mirror
 
@@ -28,8 +28,11 @@ Click `hadoop-1.0.4/` directory link
 
 Download "hadoop-1.0.4-bin.tar.gz"
 
-### Unpack the downloaded tar (I've unpacked it in a directory named '~/Hadoop')
+### Unpack the downloaded tar 
 
+I've unpacked it in a directory named '~/Hadoop'
+
+	cd ~/Hadoop
 	tar xvzf ~/Downloads/hadoop-1.0.4-bin.tar.gz
 
 ### Create a file to source for the environment settings
