@@ -152,7 +152,7 @@ You should see something like:
 
 Start Hadoop job-tracker and task-tracker
 
-     start-mapred.sh
+	start-mapred.sh
 
 Check that you have the dfs and mapred daemons running
 
@@ -167,4 +167,13 @@ You should see something like:
 	27827 DataNode
 	26384 NameNode
 	28259 Jps
+
+Once the cluster is up and running you can access the web interfaces on these adresses:
+- NameNode: http://localhost:50070/dfshealth.jsp
+- JobTracker: http://localhost:50030/jobtracker.jsp
+
+When you are done testing you can use these commands to shut the cluster down:
+
+	stop-mapred.sh
+	stop-dfs.sh
 
