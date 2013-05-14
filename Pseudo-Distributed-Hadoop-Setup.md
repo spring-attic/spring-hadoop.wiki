@@ -123,7 +123,7 @@ Create a hadoop-1.0.4-env file with the following content
 	    </property>
 	</configuration>
 
-### Modify the hadoop-1.0.4.conf/hadoop-env.sh file. 
+### Modify the `hadoop-1.0.4/conf/hadoop-env.sh` file. 
 
 You need to add the JAVA_HOME setting that we also set in the previous step above
 (again adjust this to match your system):
