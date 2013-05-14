@@ -176,7 +176,7 @@ This would be a good time to run the tests for the spring-hadoop project.
 - source is available here: [https://github.com/SpringSource/spring-hadoop](https://github.com/SpringSource/spring-hadoop)
 - run tests using the command:
 
-	
+  
 	./gradlew -Phd.fs=hdfs://localhost:8020 -Phd.jt=localhost:8021 clean build
 
 When you are done testing you can use these commands to shut the cluster down:
