@@ -10,6 +10,8 @@ If you are using Windows, try installing Hadoop in a Virtual Machine running Lin
 
 ### Make sure you have a current JDK installed (Java 6 or better)
 
+Check the Java version with `java -version`
+
 ### Configure ssh
 
 Make sure you can ssh to your local system
