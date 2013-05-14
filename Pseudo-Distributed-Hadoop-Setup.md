@@ -1,10 +1,16 @@
 ## Basic instructions for setting up Hadoop in a Pseudo-Distributed Mode
 
+### You need an operating system that can run Hadoop. It should run well on most Linux distributions, we have tried Ubuntu and Fedora. Mac OS X 10.6 (Snow Leopard) or later should work as well.
+
+If you are using Windows, try installing Hadoop in a Virtual Machine running Linux.
+
+**NOTE:** When you use Mac OS X, make sure to replace any `/home` directory references with `/Users`
+
 ### Make sure you have a current JDK installed (Java 6 or better)
 
 ### Configure ssh
 
-Make sure you can ssh to the system
+Make sure you can ssh to your local system
 
 Create ssh key - _no need to do this if you already have one_
 
@@ -46,7 +52,7 @@ Create a hadoop-1.0.4-env file with the following content
 
 	export JAVA_HOME=/usr/lib/jvm/java-1.7.0-openjdk-1.7.0.19.x86_64
 
-	export HADOOP_PREFIX="/home/trisberg/Hadoop/hadoop-1.0.4"
+	export HADOOP_PREFIX="${HOME}/Hadoop/hadoop-1.0.4"
 	export HADOOP_MAPRED_HOME=${HADOOP_PREFIX}
 	export HADOOP_COMMON_HOME=${HADOOP_PREFIX}
 	export HADOOP_CONF_DIR=$HADOOP_PREFIX/conf
@@ -57,7 +63,7 @@ Create a hadoop-1.0.4-env file with the following content
 ### Modify the main config files in the hadoop-1.0.4/conf directory
 
 `core-site.xml` should have this content
-(you can modify the 'hadoop.tmp.dir' directory to your liking):
+(you can modify the value for 'hadoop.tmp.dir' directory to your liking, remember to replace '/home' with '/Users' for Mac OS X):
 
 	<?xml version="1.0"?>
 	<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
@@ -114,7 +120,7 @@ Create a hadoop-1.0.4-env file with the following content
 
 ### Modify the hadoop-1.0.4.conf/hadoop-env.sh file. 
 
-You need to add the JAVA_HOME setting that we also set in step 5 above
+You need to add the JAVA_HOME setting that we also set in the previous step above
 (again adjust this to match your system):
 
 	...
