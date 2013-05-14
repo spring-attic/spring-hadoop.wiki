@@ -1,6 +1,8 @@
 ## Basic instructions for setting up Hadoop in a Pseudo-Distributed Mode
 
-### You need an operating system that can run Hadoop. It should run well on most Linux distributions, we have tried Ubuntu and Fedora. Mac OS X 10.6 (Snow Leopard) or later should work as well.
+### You need an operating system that can run Hadoop. 
+
+It should run well on most Linux distributions, we have tried Ubuntu and Fedora. Mac OS X 10.6 (Snow Leopard) or later should work as well.
 
 If you are using Windows, try installing Hadoop in a Virtual Machine running Linux.
 
