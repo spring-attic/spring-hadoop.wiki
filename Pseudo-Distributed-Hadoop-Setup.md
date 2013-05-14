@@ -35,6 +35,7 @@ Download "hadoop-1.0.4-bin.tar.gz"
 
 I've unpacked it in a directory named '~/Hadoop'
 
+	mkdir ~/Hadoop
 	cd ~/Hadoop
 	tar xvzf ~/Downloads/hadoop-1.0.4-bin.tar.gz
 
