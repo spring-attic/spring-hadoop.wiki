@@ -53,7 +53,7 @@ I've unpacked it in a directory named '~/Hadoop'
 Create a hadoop-1.0.4-env file with the following content 
 (modify the JAVA_HOME and HADOOP_PREFIX to match your system):
 
-	export JAVA_HOME=/usr/lib/jvm/java-1.7.0-openjdk-1.7.0.19.x86_64
+	export JAVA_HOME=/usr/lib/jvm/java-7-openjdk-amd64
 
 	export HADOOP_PREFIX="${HOME}/Hadoop/hadoop-1.0.4"
 	export HADOOP_MAPRED_HOME=${HADOOP_PREFIX}
@@ -130,7 +130,7 @@ You need to add the JAVA_HOME setting that we also set in the previous step abov
 
 	# The java implementation to use.  Required.
 	# export JAVA_HOME=/usr/lib/j2sdk1.5-sun
-	export JAVA_HOME=/usr/lib/jvm/java-1.7.0-openjdk-1.7.0.19.x86_64
+	export JAVA_HOME=/usr/lib/jvm/java-7-openjdk-amd64
 
 	...
 
