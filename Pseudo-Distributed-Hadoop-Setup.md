@@ -6,9 +6,12 @@
 
 Make sure you can ssh to the system
 
-Create ssh key and add it to authorized keys
+Create ssh key - _no need to do this if you already have one_
 
 	ssh-keygen -t dsa -P '' -f ~/.ssh/id_dsa
+
+Add the ssh key to authorized keys so you can log in without a password
+
 	cat ~/.ssh/id_dsa.pub >> ~/.ssh/authorized_keys
 	chmod 622 ~/.ssh/authorized_keys
 
