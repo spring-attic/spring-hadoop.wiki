@@ -168,6 +168,8 @@ You should see something like:
 	26384 NameNode
 	28259 Jps
 
+If one of the processes is missing you need to check the logs for clues to what could be wrong. Log files are available in the ` hadoop-1.0.4/logs` directory.
+
 Once the cluster is up and running you can access the web interfaces on these adresses:
 - NameNode: http://localhost:50070/dfshealth.jsp
 - JobTracker: http://localhost:50030/jobtracker.jsp
