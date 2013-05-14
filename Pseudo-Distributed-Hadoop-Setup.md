@@ -26,6 +26,7 @@ Add the ssh key to authorized keys so you can log in without a password
 Try connecting to local host with ssh (should not be prompted for password)
 
 	ssh localhost
+	exit
 
 ### Download hadoop-1.0.4-bin.tar.gz 
 
