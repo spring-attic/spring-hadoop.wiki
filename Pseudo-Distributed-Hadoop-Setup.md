@@ -8,7 +8,7 @@ If you are using Windows, try installing Hadoop in a Virtual Machine running Lin
 
 **NOTE:** When you use Mac OS X, make sure to replace any `/home` directory references with `/Users`
 
-### Make sure you have a current JDK installed (Java 6 or better)
+### Make sure you have a current JDK installed (Java 6 or later)
 
 Check the Java version with `java -version`
 
