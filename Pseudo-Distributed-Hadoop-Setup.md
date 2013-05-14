@@ -194,7 +194,7 @@ This would be a good time to run the tests for the spring-hadoop project.
 - run tests using the command:
 `./gradlew -Phd.fs=hdfs://localhost:8020 -Phd.jt=localhost:8021 clean build`
 
-When you are done testing you can use these commands to shut the cluster down:
+When you are done testing you can use these commands to shut down the cluster:
 
 	stop-mapred.sh
 	stop-dfs.sh
