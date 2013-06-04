@@ -23,7 +23,7 @@ Create ssh key - _no need to do this if you already have one_
 Add the ssh key to authorized keys so you can log in without a password
 
 	cat ~/.ssh/id_dsa.pub >> ~/.ssh/authorized_keys
-	chmod 622 ~/.ssh/authorized_keys
+	chmod 600 ~/.ssh/authorized_keys
 
 Try connecting to local host with ssh (should not be prompted for password)
 
