@@ -36,7 +36,7 @@ Anyone using Maven to build a Java app with just plain Hadoop needs to add the f
 <repository>
  <id>org.springsource.maven.milestone</id>
  <name>SpringSource Maven Release Repository</name>
- <url>http://repo.springsource.org/l...>
+ <url>http://repo.springsource.org/libs-release</url>
 </repository>
 ```
 
