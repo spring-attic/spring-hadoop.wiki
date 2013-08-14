@@ -1,10 +1,10 @@
-If you build your own applications targeting the Pivotal HD 1.0 distribution you'll need to use the Hadoop artifacts that now are available in the SpringSource Release Repository. The version to use for the artifacts is `2.0.2-alpha-gphd-2.0.1.0`.
+If you build your own applications with Maven targeting the Pivotal HD 1.0 distribution then you can use the Hadoop artifacts that now are available in the SpringSource Release Repository. The version to use for the artifacts is `2.0.2-alpha-gphd-2.0.1.0`.
 
 ### Spring for Apache Hadoop application using Maven
 
-If you are using Spring for Apache Hadoop with Pivotal HD 1.0 then you need to use the SpringSource Milestone Repository instead of the Release Repository since the version of spring-data-hadoop you need is in a milestone release at the moment.
+If you are using Spring for Apache Hadoop with Pivotal HD 1.0 then you need to use the SpringSource Milestone Repository instead of the Release Repository since the version of spring-data-hadoop you should use is in a milestone release at the moment.
 
-Add the following repository to your pom:
+Add the following repository to your Maven pom:
 
 ```
 <repository>
@@ -40,4 +40,4 @@ Anyone using Maven to build a Java app with just plain Hadoop needs to add the f
 </repository>
 ```
 
-Then, by using `2.0.2-alpha-gphd-2.0.1.0` as the version for any hadoop dependencies the correct jars should be resolved.
+With this repository added and by using `2.0.2-alpha-gphd-2.0.1.0` as the version for any hadoop dependencies the correct jars should be resolved.
