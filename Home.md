@@ -7,7 +7,7 @@ The Spring Hadoop provides extensions to [Spring](http://www.springsource.org/sp
 * [POJO MapReduce](https://github.com/SpringSource/spring-hadoop/wiki/Map-Reduce)
 
 # Samples
-* [Introduction and list of samples](Sample-Projects)
+* [Introduction and list of samples](Sample Projects)
 
 # Building using supported distributions
 * Apache Hadoop version 1.x
