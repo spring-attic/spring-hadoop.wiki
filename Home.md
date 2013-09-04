@@ -4,17 +4,17 @@ The Spring Hadoop provides extensions to [Spring](http://www.springsource.org/sp
 
 # Features
 * Data Pipelines
-* [POJO MapReduce](https://github.com/SpringSource/spring-hadoop/wiki/Map-Reduce)
+* [POJO MapReduce](wiki/Map-Reduce)
 
 # Samples
-* [Introduction and list of samples](Sample Projects)
+* [Introduction and list of samples](wiki/Sample-Projects)
 
 # Building using supported distributions
 * Apache Hadoop version 1.x
 * Apache Hadoop version 2.0
 * Cloudera CDH4
 * Hortonworks HDP 1.3
-* [Pivotal HD 1.0](https://github.com/SpringSource/spring-hadoop/wiki/Build-with-Pivotal-HD-1.0)
+* [Pivotal HD 1.0](wiki/Build-with-Pivotal-HD-1.0)
 
 # Developer Resources
-* [Getting Started](https://github.com/SpringSource/spring-hadoop/wiki/Getting-Started)
+* [Getting Started](wiki/Getting-Started)
