@@ -1,4 +1,4 @@
-If you build your own applications with Maven targeting the Pivotal HD 1.0 distribution then you can use the Hadoop artifacts that now are available in the Spring IO Release Repository. The version to use for the artifacts is `2.0.2-alpha-gphd-2.0.1.0`.
+If you build your own applications with Maven targeting the Pivotal HD 1.0 distribution then you can use the Hadoop artifacts that are now available in the Spring IO Release Repository. The version to use for the artifacts is `2.0.2-alpha-gphd-2.0.1.0`.
 
 ### Spring for Apache Hadoop application using Maven
 
