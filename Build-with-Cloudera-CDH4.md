@@ -2,17 +2,7 @@ If you build your own applications with Maven targeting Cloudera CDH4 then you c
 
 ### Spring for Apache Hadoop application using Maven
 
-If you are using Spring for Apache Hadoop with Cloudera CDH4 then you need to add one of the following repositories to your Maven pom:
-
-```
-<repository>
-  <id>cloudera</id>
-  <name>Cloudera Repository</name>
-  <url>https://repository.cloudera.com/artifactory/cloudera-repos/</url>
-</repository>
-```
-
-*OR*
+If you are using Spring for Apache Hadoop with Cloudera CDH4 then you need to add the following repository to your Maven pom:
 
 ```
 <repository>
