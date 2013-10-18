@@ -1,4 +1,4 @@
-If you build your own applications with Maven targeting the Cloudera CDH4 then you can use the new Spring for Apache Hadoop 1.0.1 release using a version of `1.0.1.RELEASE-cdh4`.
+If you build your own applications with Maven targeting Cloudera CDH4 then you can use the new Spring for Apache Hadoop 1.0.1 release using a version of `1.0.1.RELEASE-cdh4`.
 
 ### Spring for Apache Hadoop application using Maven
 
