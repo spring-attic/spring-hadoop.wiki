@@ -13,7 +13,7 @@ The Spring Hadoop provides extensions to [Spring](http://www.springsource.org/sp
 * Apache Hadoop version 1.x
 * Apache Hadoop version 2.0
 * [Cloudera CDH4](wiki/Build-with-Cloudera-CDH4)
-* Hortonworks HDP 1.3
+* [Hortonworks HDP 1.3](wiki/Build-with-Hortonworks-HDP-1.3)
 * [Pivotal HD 1.0](wiki/Build-with-Pivotal-HD-1.0)
 
 # Developer Resources
