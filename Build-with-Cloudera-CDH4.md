@@ -1,4 +1,4 @@
-If you build your own applications with Maven targeting Cloudera CDH4 then you can use the new Spring for Apache Hadoop 1.0.1 release using a version of `1.0.1.RELEASE-cdh4`.
+If you build your own applications with Maven targeting Cloudera CDH4 then you can use the latest Spring for Apache Hadoop 1.0.x release using a version of `1.0.2.RELEASE-cdh4`.
 
 ### Spring for Apache Hadoop application using Maven
 
@@ -22,7 +22,7 @@ The dependency to use for the Cloudera CDH4 "flavor" of spring-data-hadoop is:
 <dependency>
   <groupId>org.springframework.data</groupId>
   <artifactId>spring-data-hadoop</artifactId>
-  <version>1.0.1.RELEASE-cdh4</version>
+  <version>1.0.2.RELEASE-cdh4</version>
 </dependency>
 ```
 
