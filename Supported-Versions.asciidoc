@@ -1,0 +1,31 @@
+
+**SHDP 1.x ( hadoop 1.0.4 - 2.2.0 / HBase 0.94.x / Pig 0.11 / Hive 0.10 )**
+
+[width="80%",cols="10,3,^2,^2",options="header"]
+|=========================================================
+|Distro |Version |Publish |CI Build
+|hadoop10|1.0.4| |
+|hadoop11|1.1.2| |
+|hadoop12 [default] | 1.2.1 | Y | Y
+|hadoop22 | 2.2.0 | Y | 
+|phd1 | 2.0.5-alpha-gphd-2.1.0.0 | Y | Y
+|cdh3 | 0.20.2-cdh3u50 | |
+|cdh4 | 2.0.0-mr1-cdh4.6.0 | Y | Y
+|hdp13 | 1.2.0 | Y | Y
+|=========================================================
+
+
+**SHDP 2.x ( hadoop 1.2.1 - latest )**
+[width="80%",cols="10,3,^2,^2",options="header"]
+|=========================================================
+|Distro |Version |Publish |CI Build
+|hadoop12 | 1.2.1 | Y | Y
+|hadoop22 [default] | 2.2.0 | Y | Y
+|phd1 | 2.0.5-alpha-gphd-2.1.0.0 | Y | Y
+|phd20 | 2.2.0-gphd-3.0.0.0 | Y | Y
+|cdh4 | 2.0.0-cdh4.6.0 | Y | 
+|cdh5 | 2.3.0-cdh5.0.0 | |
+|hdp13 | 1.2.0 | Y | Y
+|hdp20 | 2.2.0 | Y | 
+|hdp21 | 2.4.0 | Y | 
+|=========================================================
