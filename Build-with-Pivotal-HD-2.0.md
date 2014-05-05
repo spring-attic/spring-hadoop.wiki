@@ -50,3 +50,13 @@ Anyone using Maven to build a Java app with just plain Hadoop needs to add the f
 ```
 
 With this repository added and by using `2.2.0-gphd-3.0.1.0` as the version for any Hadoop dependencies the correct jars should be resolved.
+
+### Hive, Pig and HBase
+
+If you are using Hive, Pig or HBase dependencies you should use the following versions in your Maven pom:
+
+- Hive `0.12.0-gphd-3.0.1.0`
+- Pig `0.12.0-gphd-3.0.1.0`
+- HBase `0.96.0-hadoop2-gphd-3.0.1.0`
+
+
