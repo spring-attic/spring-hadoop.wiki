@@ -16,7 +16,9 @@ The Spring Hadoop provides extensions to [Spring](http://www.springsource.org/sp
 * [Pivotal HD 1.1](wiki/Build-with-Pivotal-HD-1.1)
 * [Pivotal HD 2.0](wiki/Build-with-Pivotal-HD-2.0)
 * [Cloudera CDH4](wiki/Build-with-Cloudera-CDH4)
+* [Cloudera CDH5](wiki/Build-with-Cloudera-CDH5)
 * [Hortonworks HDP 1.3](wiki/Build-with-Hortonworks-HDP-1.3)
+* [Hortonworks HDP 2.1](wiki/Build-with-Hortonworks-HDP-2.1)
 
 # Developer Resources
 * [Getting Started](wiki/Getting-Started)
