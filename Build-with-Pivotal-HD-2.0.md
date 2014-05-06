@@ -8,7 +8,7 @@ If you are using Spring for Apache Hadoop with Pivotal HD 2.0 then you need to a
 <repository>
   <id>spring-releases</id>
   <name>Spring Release Repository</name>
-  <url>http://repo.spring.io/libs-release</url>
+  <url>http://repo.spring.io/libs-milestone</url>
 </repository>
 ```
 
