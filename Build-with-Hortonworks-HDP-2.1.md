@@ -6,8 +6,8 @@ If you are using Spring for Apache Hadoop with Hortonworks HDP 2.1 then you need
 
 ```
 <repository>
-  <id>spring-releases</id>
-  <name>Spring Release Repository</name>
+  <id>spring-milestone</id>
+  <name>Spring Milestone Repository</name>
   <url>http://repo.spring.io/libs-milestone</url>
 </repository>
 ```
