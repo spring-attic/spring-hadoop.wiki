@@ -5,7 +5,7 @@
 [width="80%",cols="10,3,^2,^2",options="header"]
 |=========================================================
 |Distro |Version |Publish |CI Build
-|hadoop12 | 1.2.1 | Y | [Y](https://build.spring.io/browse/SPRINGDATAHADOOP-APACHEHADOOP121)
+|hadoop12 | 1.2.1 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-APACHEHADOOP121[Y]
 |hadoop22 [default] | 2.2.0 | Y | Y
 |hadoop24 | 2.4.0 | | 
 |phd1 | 2.0.5-alpha-gphd-2.1.0.0 | Y |
