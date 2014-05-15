@@ -6,7 +6,7 @@
 |=========================================================
 |Distro |Version |Publish |CI Build
 |hadoop12 | 1.2.1 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-APACHEHADOOP121[Y]
-|hadoop22 [default] | 2.2.0 | Y | Y
+|hadoop22 [default] | 2.2.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-HADOOP20[Y]
 |hadoop24 | 2.4.0 | | 
 |phd1 | 2.0.5-alpha-gphd-2.1.0.0 | Y |
 |phd20 | 2.2.0-gphd-3.0.0.0 | Y | Y
