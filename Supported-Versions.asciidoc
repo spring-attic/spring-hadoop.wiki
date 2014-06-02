@@ -14,7 +14,7 @@
 |cdh5 | 2.3.0-cdh5.0.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-CDH5[CDH5]
 |hdp13 | 1.2.0 | Y | 
 |hdp20 | 2.2.0 | Y | 
-|hdp21 | 2.4.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-HDP2X[SPRINGDATAHADOOP-HDP2X]
+|hdp21 | 2.4.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-HDP2X[HDP2X]
 |=========================================================
 
 === Spring for Apache Hadoop 1.x
