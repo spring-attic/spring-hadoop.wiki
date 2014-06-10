@@ -41,9 +41,9 @@
 |Distro |Version |Publish |CI Build
 |hadoop10|1.0.4| |
 |hadoop11|1.1.2| |
-|hadoop12 [default] | 1.2.1 | Y | Y
+|hadoop12 [default] | 1.2.1 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-SHDP1X[SHDP1X]
 |hadoop22 | 2.2.0 | Y | 
-|phd1 | 2.0.5-alpha-gphd-2.1.0.0 | Y | Y
+|phd1 | 2.0.5-alpha-gphd-2.1.0.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-PHD10[PHD10]
 |cdh3 | 0.20.2-cdh3u50 | |
 |cdh4 | 2.0.0-mr1-cdh4.6.0 | Y | Y
 |hdp13 | 1.2.0 | Y | Y
