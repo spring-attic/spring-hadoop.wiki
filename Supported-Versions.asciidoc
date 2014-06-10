@@ -7,7 +7,7 @@
 |Distro |Version |Publish |CI Build
 |hadoop22 | 2.2.0 | Y | 
 |hadoop24 [default] | 2.4.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-HADOOP20[HADOOP20] 
-|phd20 | 2.2.0-gphd-3.0.0.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-PHD2X [PHD2X]
+|phd20 | 2.2.0-gphd-3.0.0.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-PHD2X[PHD2X]
 |cdh5 | 2.3.0-cdh5.0.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-CDH5[CDH5]
 |hdp20 | 2.2.0 | Y | 
 |hdp21 | 2.4.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-HDP2X[HDP2X]
@@ -24,7 +24,7 @@
 |hadoop22 [default] | 2.2.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-HADOOP20[HADOOP20]
 |hadoop24 | 2.4.0 | | 
 |phd1 | 2.0.5-alpha-gphd-2.1.0.0 | Y |
-|phd20 | 2.2.0-gphd-3.0.0.0 | Y | Y
+|phd20 | 2.2.0-gphd-3.0.0.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-PHD2X[PHD2X]
 |cdh4 | 2.0.0-cdh4.6.0 | Y | 
 |cdh5 | 2.3.0-cdh5.0.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-CDH5[CDH5]
 |hdp13 | 1.2.0 | Y | 
