@@ -3,7 +3,7 @@
 In order to run the examples you need a working Hadoop installation
 and Java SDK 1.6 or later installed. Some examples are designed to run against multiple distributions 
 and Hadoop versions while others only works against a specific distribution or version. The majority 
-should run using the most recent stable Apache Hadoop version which currently is 1.2.1.
+should run using the most recent stable Apache Hadoop version which currently is 2.2.0.
 
 ## Sample Apps
 
