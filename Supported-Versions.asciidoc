@@ -15,7 +15,7 @@
 
 === Spring for Apache Hadoop 2.0.x
 
-**( hadoop 1.2.1 - latest versions )**
+**( hadoop 1.2.1 - 2.4.0 )**
 
 [width="80%",cols="10,3,^2,^2",options="header"]
 |=========================================================
