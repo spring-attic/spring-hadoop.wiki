@@ -6,7 +6,7 @@ If you build your own applications with Maven targeting Apache Hadoop 2.2.x then
 
 We have recently started publishing "flavors" of the Spring for Apache Hadoop project built against different Hadoop distributions. This allows for better transitive dependency resolution.
 
-The dependency to use for the Apache Hadoop 2.2.x "flavor" (which is the default) of spring-data-hadoop is:
+The dependency to use for the Apache Hadoop 2.2.0 "flavor" (which is the default) of spring-data-hadoop is:
 
 ```
 <dependency>
@@ -22,7 +22,7 @@ If you prefer to use Spring for Apapche Hadoop version 1.0 when building your ow
 
 ### Spring for Apache Hadoop application using Maven
 
-The dependency to use for the Apache Hadoop 2.2.x "flavor" of spring-data-hadoop is:
+The dependency to use for the Apache Hadoop 2.2.0 "flavor" of spring-data-hadoop is:
 
 ```
 <dependency>
