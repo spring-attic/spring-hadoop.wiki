@@ -12,7 +12,7 @@ Note: The Spring IO repository is caching Cloudera artifacts that the Spring for
 
 ## Current: Spring for Apache Hadoop v2.0
 
-If you build your own applications with Maven targeting Cloudera CDH4 then you can use the latest Spring for Apache Hadoop 1.0.x release using a version of `1.0.2.RELEASE-cdh4`.
+If you build your own applications with Maven targeting Cloudera CDH4 then you can use the latest Spring for Apache Hadoop 2.0.x release using a version of `2.0.0.RELEASE-cdh4`.
 
 ### Spring for Apache Hadoop v2.0 application using Maven
 
