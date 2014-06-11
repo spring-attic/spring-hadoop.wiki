@@ -2,9 +2,9 @@ If you are using Spring for Apache Hadoop with Cloudera CDH5 then you need to ad
 
 ```
 <repository>
-  <id>spring-milestone</id>
-  <name>Spring Milestone Repository</name>
-  <url>http://repo.spring.io/libs-milestone</url>
+  <id>spring-release</id>
+  <name>Spring Release Repository</name>
+  <url>http://repo.spring.io/libs-release</url>
 </repository>
 ```
 
