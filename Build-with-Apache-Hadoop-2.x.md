@@ -1,6 +1,6 @@
 ## Current: Spring for Apache Hadoop v2.0
 
-If you build your own applications with Maven targeting Apache Hadoop 2.2.x then you can use the latest Spring for Apache Hadoop 2.0.x release using a version of `2.0.0.RELEASE`.
+If you build your own applications with Maven targeting Apache Hadoop 2.2.x then you can use the latest Spring for Apache Hadoop 2.0 release using a version of `2.0.0.RELEASE`.
 
 ### Spring for Apache Hadoop application using Maven
 
