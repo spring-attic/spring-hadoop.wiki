@@ -12,7 +12,7 @@ mapreduce.app-submission.cross-platform=true
 
 - specify the Hadoop home directory that contains the winutils.exe program
 
-  - If you don't have a local Hadoop install on Windows you can download [winutils.exe](http://public-repo-1.hortonworks.com/hdp-win-alpha/winutils.exe)
+  - If you don't have a local Hadoop install on Windows you can download [winutils.exe](http://public-repo-1.hortonworks.com/hdp-win-alpha/winutils.exe) and then:
     - create a Hadoop home directory
     - place winutils.exe in a bin under that Hadoop home directory
   - use a system property -Dhadoop.home.dir to point to the Hadoop home directory when you start the Java process
