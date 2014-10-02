@@ -1,4 +1,4 @@
-If your client runs on Windows there is a couple of things you need to be aware of.
+If your Hadoop client runs on Windows there are a couple of things you need to be aware of.
 
 You need to:
 
