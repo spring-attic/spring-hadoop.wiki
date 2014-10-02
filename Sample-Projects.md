@@ -5,7 +5,7 @@ and Java SDK 1.6 or later installed. Some examples are designed to run against m
 and Hadoop versions while others only works against a specific distribution or version. The majority 
 should run using the default Apache Hadoop version which currently is 2.2.0.
 
-If you are running your Hadoop client on Windows accessing an Hadoop cluster running on Linux then there are a few things to consider. See the [this](Using-a-Windows-client-together-with-a-Linux-cluster) page.
+> ***NOTE:*** If you are running your Hadoop client on Windows accessing an Hadoop cluster running on Linux then there are a few things to consider. See the [this](Using-a-Windows-client-together-with-a-Linux-cluster) page.
 
 ## Sample Apps
 
