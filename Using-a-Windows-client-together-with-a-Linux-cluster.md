@@ -1,4 +1,4 @@
-If your Hadoop client runs on Windows and the Hadoop cluster run on Linux then there are a couple of things you need to be aware of.
+If your Hadoop client runs on Windows and the Hadoop cluster runs on Linux then there are a couple of things you need to be aware of.
 
 You need to:
 
