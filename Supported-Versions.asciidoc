@@ -1,14 +1,14 @@
 === Spring for Apache Hadoop 2.1.x
 
-**( hadoop 2.2.0 - latest versions )**
+**( hadoop 2.2.0 based distros - latest versions )**
 
 [width="80%",cols="10,3,^2,^2",options="header"]
 |=========================================================
 |Distro |Version |Publish |CI Build
-|hadoop22 | 2.2.0 | Y | 
+|hadoop25 | 2.5.1 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-MASTER
 |hadoop24 [default] | 2.4.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-HADOOP20[HADOOP20] 
-|phd20 | 2.2.0-gphd-3.0.1.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-PHD2X[PHD2X]
-|cdh5 | 2.3.0-cdh5.0.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-CDH5[CDH5]
+|phd21 | 2.2.0-gphd-3.1.0.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-PHD2X[PHD2X]
+|cdh5 | 2.5.0-cdh5.2.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-CDH5[CDH5]
 |hdp20 | 2.2.0 | Y | 
 |hdp21 | 2.4.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-HDP2X[HDP2X]
 |=========================================================
