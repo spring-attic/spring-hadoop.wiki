@@ -12,7 +12,7 @@ Note: The Spring IO repository is caching Cloudera artifacts that the Spring for
 
 ## Current: Spring for Apache Hadoop v2.0
 
-If you build your own applications with Maven targeting Cloudera CDH5 then you can use the latest Spring for Apache Hadoop 2.0 release using a version of `2.0.0.RELEASE-cdh5`.
+If you build your own applications with Maven targeting Cloudera CDH5 then you can use the latest Spring for Apache Hadoop 2.0 release using a version of `2.0.3.RELEASE-cdh5`.
 
 ### Spring for Apache Hadoop v2.0 application using Maven
 
@@ -24,7 +24,7 @@ The dependency to use for the Cloudera CDH5 "flavor" of spring-data-hadoop is:
 <dependency>
   <groupId>org.springframework.data</groupId>
   <artifactId>spring-data-hadoop</artifactId>
-  <version>2.0.0.RELEASE-cdh5</version>
+  <version>2.0.3.RELEASE-cdh5</version>
 </dependency>
 ```
 
