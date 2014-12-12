@@ -5,12 +5,15 @@
 [width="80%",cols="10,3,^2,^2",options="header"]
 |=========================================================
 |Distro |Version |Publish |CI Build
+|hadoop26 | 2.6.0 | Y | 
 |hadoop25 [default] | 2.5.1 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-MASTER[Master]
 |hadoop24 | 2.4.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-HADOOP20[HADOOP20] 
+|phd20 | 2.2.0-gphd-3.0.1.0 |  | 
 |phd21 | 2.2.0-gphd-3.1.0.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-PHD2X[PHD2X]
 |cdh5 | 2.5.0-cdh5.2.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-CDH5[CDH5]
 |hdp20 | 2.2.0 | Y | 
 |hdp21 | 2.4.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-HDP2X[HDP2X]
+|hdp22 | 2.6.0 | Y | 
 |=========================================================
 
 === Spring for Apache Hadoop 2.0.x
@@ -22,11 +25,14 @@
 |Distro |Version |Publish |CI Build
 |hadoop12 | 1.2.1 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-APACHEHADOOP121[APACHEHADOOP121]
 |hadoop22 [default] | 2.2.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-HADOOP20[HADOOP20]
-|hadoop24 | 2.4.0 | | 
+|hadoop24 | 2.4.1 | | 
+|hadoop25 | 2.5.1 | | 
+|hadoop26 | 2.6.0 | | 
 |phd1 | 2.0.5-alpha-gphd-2.1.0.0 | Y |
 |phd20 | 2.2.0-gphd-3.0.1.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-PHD2X[PHD2X]
+|phd21 | 2.2.0-gphd-3.1.0.0 | Y | 
 |cdh4 | 2.0.0-cdh4.6.0 | Y | 
-|cdh5 | 2.3.0-cdh5.0.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-CDH5[CDH5]
+|cdh5 | 2.5.0-cdh5.2.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-CDH5[CDH5]
 |hdp13 | 1.2.0 | Y | 
 |hdp20 | 2.2.0 | Y | 
 |hdp21 | 2.4.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-HDP2X[HDP2X]
