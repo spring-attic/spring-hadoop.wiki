@@ -18,7 +18,7 @@ Note: The hadoop12 suffix for the spring-data-hadoop version will select the cor
 
 ## Previous: Spring for Apache Hadoop v1.x
 
-If you prefer to use Spring for Apapche Hadoop version 1.0 when building your own applications with Maven targeting Apache Hadoop 1.2.1 then you can use a version of `1.1.0.RELEASE`.
+If you prefer to use Spring for Apapche Hadoop version 1.x when building your own applications with Maven targeting Apache Hadoop 1.2.1 then you can use a version of `1.1.0.RELEASE`.
 
 ### Spring for Apache Hadoop v1.x application using Maven
 
