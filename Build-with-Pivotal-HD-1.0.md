@@ -20,7 +20,7 @@ The dependency to use for the Pivotal HD 1.0 "flavor" of spring-data-hadoop is:
 <dependency>
   <groupId>org.springframework.data</groupId>
   <artifactId>spring-data-hadoop</artifactId>
-  <version>1.0.1.RELEASE-phd1</version>
+  <version>1.0.2.RELEASE-phd1</version>
 </dependency>
 ```
 
