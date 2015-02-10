@@ -8,11 +8,11 @@ If you are using Spring for Apache Hadoop with Pivotal HD 2.1 then you need to a
 </repository>
 ```
 
-## Current: Spring for Apache Hadoop v2.0
+## Current: Spring for Apache Hadoop v2.1
 
-If you build your own applications with Maven targeting the Pivotal HD 2.0 distribution then you can use the Hadoop artifacts that are now available in the Spring IO Release Repository. The version to use for the artifacts is `2.2.0-gphd-3.1.0.0`.
+If you build your own applications with Maven targeting the Pivotal HD 2.1 distribution then you can use the Hadoop artifacts that are now available in the Spring IO Release Repository. The version to use for the artifacts is `2.2.0-gphd-3.1.0.0`.
 
-### Spring for Apache Hadoop v2.0 application using Maven
+### Spring for Apache Hadoop v2.1 application using Maven
 
 We have recently started publishing "flavors" of the Spring for Apache Hadoop project built against different Hadoop distributions. This allows for better transitive dependency resolution.
 
@@ -22,7 +22,7 @@ The dependency to use for the Pivotal HD 2.1 "flavor" of spring-data-hadoop is:
 <dependency>
   <groupId>org.springframework.data</groupId>
   <artifactId>spring-data-hadoop</artifactId>
-  <version>2.0.4.RELEASE-phd21</version>
+  <version>2.1.0.RELEASE-phd21</version>
 </dependency>
 ```
 
@@ -37,7 +37,7 @@ If you are submitting YARN jobs from your application, then you should also add 
 </dependency>
 ```
 
-Note: The phd20 suffix for the spring-data-hadoop version will select the correct build that resolves the transitive dependencies for Pivotal HD 2.1.
+Note: The phd21 suffix for the spring-data-hadoop version will select the correct build that resolves the transitive dependencies for Pivotal HD 2.1.
 
 ## Non-Spring Java application using Maven
 
