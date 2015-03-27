@@ -14,7 +14,6 @@ The Spring Hadoop provides extensions to [Spring](http://www.springsource.org/sp
 # Building using supported distributions
 * [Apache Hadoop version 1.x stable](wiki/Build-with-Apache-Hadoop-1.2.x)
 * [Apache Hadoop version 2.x stable](wiki/Build-with-Apache-Hadoop-2.x)
-* [Pivotal HD 1.0](wiki/Build-with-Pivotal-HD-1.0)
 * [Pivotal HD 1.1](wiki/Build-with-Pivotal-HD-1.1)
 * [Pivotal HD 2.1](wiki/Build-with-Pivotal-HD-2.1)
 * [Cloudera CDH4](wiki/Build-with-Cloudera-CDH4)
