@@ -10,7 +10,7 @@ If you are using Spring for Apache Hadoop with Hortonworks HDP 2.2 then you need
 
 ## Current: Spring for Apache Hadoop v2.0
 
-If you build your own applications with Maven targeting Hortonworks HDP 2.2 then you can use the latest Spring for Apache Hadoop 2.1 release using a version of `2.1.1.RELEASE-hdp22`.
+If you build your own applications with Maven targeting Hortonworks HDP 2.2 then you can use the latest Spring for Apache Hadoop 2.1 release using a version of `2.1.2.RELEASE-hdp22`.
 
 ### Spring for Apache Hadoop application using Maven
 
@@ -22,7 +22,7 @@ The dependency to use for the Hortonworks HDP 2.2 "flavor" of spring-data-hadoop
 <dependency>
   <groupId>org.springframework.data</groupId>
   <artifactId>spring-data-hadoop</artifactId>
-  <version>2.1.1.RELEASE-hdp22</version>
+  <version>2.1.2.RELEASE-hdp22</version>
 </dependency>
 ```
 
