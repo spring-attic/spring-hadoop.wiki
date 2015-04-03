@@ -8,7 +8,7 @@ If you are using Spring for Apache Hadoop with Hortonworks HDP 2.2 then you need
 </repository>
 ```
 
-## Current: Spring for Apache Hadoop v2.0
+## Current: Spring for Apache Hadoop v2.1
 
 If you build your own applications with Maven targeting Hortonworks HDP 2.2 then you can use the latest Spring for Apache Hadoop 2.1 release using a version of `2.1.2.RELEASE-hdp22`.
 
