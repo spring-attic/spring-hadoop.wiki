@@ -1,6 +1,6 @@
 ## Current: Spring for Apache Hadoop v2.1
 
-If you build your own applications with Maven targeting Apache Hadoop 2.6.0 then you can use the latest Spring for Apache Hadoop 2.1 release using a version of `2.1.1.RELEASE`.
+If you build your own applications with Maven targeting Apache Hadoop 2.6.0 then you can use the latest Spring for Apache Hadoop 2.1 release using a version of `2.1.2.RELEASE`.
 
 ### Spring for Apache Hadoop application using Maven
 
@@ -12,7 +12,7 @@ The dependency to use for the Apache Hadoop 2.6.0 "flavor" (which is the default
 <dependency>
   <groupId>org.springframework.data</groupId>
   <artifactId>spring-data-hadoop</artifactId>
-  <version>2.1.1.RELEASE</version>
+  <version>2.1.2.RELEASE</version>
 </dependency>
 ```
 
