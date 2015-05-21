@@ -10,6 +10,7 @@ The Spring Hadoop provides extensions to [Spring](http://www.springsource.org/sp
 * [Spring for Apache Hadoop 1.1.x](wiki/Distros-for-SHDP-1.1.x)
 * [Spring for Apache Hadoop 2.0.x](wiki/Distros-for-SHDP-2.0.x)
 * [Spring for Apache Hadoop 2.1.x](wiki/Distros-for-SHDP-2.1.x)
+* [Spring for Apache Hadoop 2.2.x](wiki/Distros-for-SHDP-2.2.x)
 
 # Building using supported distributions
 * [Apache Hadoop version 1.x stable](wiki/Build-with-Apache-Hadoop-1.2.x)
