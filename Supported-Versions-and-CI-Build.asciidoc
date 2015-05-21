@@ -7,7 +7,7 @@
 |Distro |Version |Publish |CI Build
 |hadoop26 [default] | 2.6.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-MASTER[Master]
 |phd21 | 2.2.0-gphd-3.1.0.0 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-PHD2X[PHD2X]
-|phd30 | 2.6.0.3.0.0.0-249 |  | 
+|phd30 | 2.6.0.3.0.0.0-249 | Y | 
 |cdh5 | 2.5.0-cdh5.3.3 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-CDH5[CDH5]
 |hdp22 | 2.6.0.2.2.4.0-2633 | Y | https://build.spring.io/browse/SPRINGDATAHADOOP-HDP2X[HDP2X]
 |=========================================================
