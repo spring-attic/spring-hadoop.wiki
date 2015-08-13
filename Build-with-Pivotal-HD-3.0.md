@@ -8,11 +8,11 @@ If you are using Spring for Apache Hadoop with Pivotal HD 3.0 then you need to a
 </repository>
 ```
 
-## Current: Spring for Apache Hadoop v2.1
+## Current: Spring for Apache Hadoop v2.2
 
 If you build your own applications with Maven targeting the Pivotal HD 3.0 distribution then you can use the Hadoop artifacts that are now available in the Spring IO Release Repository. The version to use for the artifacts is `2.6.0.3.0.0.0-249`.
 
-### Spring for Apache Hadoop v2.1 application using Maven
+### Spring for Apache Hadoop v2.2 application using Maven
 
 We have recently started publishing "flavors" of the Spring for Apache Hadoop project built against different Hadoop distributions. This allows for better transitive dependency resolution.
 
@@ -22,7 +22,7 @@ The dependency to use for the Pivotal HD 3.0 "flavor" of spring-data-hadoop is:
 <dependency>
   <groupId>org.springframework.data</groupId>
   <artifactId>spring-data-hadoop</artifactId>
-  <version>2.1.2.RELEASE-phd30</version>
+  <version>2.2.0.RELEASE-phd30</version>
 </dependency>
 ```
 
